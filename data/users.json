@@ -1,0 +1,8 @@
+[
+  {
+    "id": "13f1403d-1c89-400e-abc0-779ce426ad1c",
+    "username": "Dave Jones",
+    "password_hash": "scrypt:32768:8:1$w2o7lkQLe3ruuhCh$f126b779d5dfd0dd9896457e83f6800002c4508fc83e61f6e4fd1008d4d4e89336024e3e2664ce5ea59ab996ccf69134a34bd8a278590a3f1548dae3ee80e0b9",
+    "created_at": "2026-04-10T13:59:46.821882+00:00"
+  }
+]

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card auth-card">
+  <h2>Register</h2>
+  <p class="muted">Create a new account. Password must be 12+ chars with upper/lowercase and a special character.</p>
+
+  <form method="post" class="stack-form">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+
+    <label>Username</label>
+    <input type="text" name="username" minlength="3" maxlength="50" required>
+
+    <label>Password</label>
+    <input type="password" name="password" minlength="12" maxlength="120" required>
+
+    <label>Confirm Password</label>
+    <input type="password" name="confirm_password" minlength="12" maxlength="120" required>
+
+    <button type="submit" class="btn">Create Account</button>
+  </form>
+
+  <p class="muted">Already registered? <a href="{{ url_for('login') }}">Login</a>.</p>
+</section>
+{% endblock %}

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card auth-card">
+  <h2>Edit Detail</h2>
+  <p class="muted">Update your saved record.</p>
+
+  <form method="post" class="stack-form">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+
+    <label>Title</label>
+    <input type="text" name="title" value="{{ detail.title }}" maxlength="100" required>
+
+    <label>Message</label>
+    <textarea name="message" rows="6" maxlength="1000">{{ detail.message }}</textarea>
+
+    <div class="actions">
+      <button type="submit" class="btn">Save Changes</button>
+      <a class="btn btn-light" href="{{ url_for('hello') }}">Cancel</a>
+    </div>
+  </form>
+</section>
+{% endblock %}

@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card auth-card">
+  <h2>Something went wrong</h2>
+  <p>{{ message }}</p>
+  <a class="btn" href="{{ url_for('index') }}">Go Home</a>
+</section>
+{% endblock %}

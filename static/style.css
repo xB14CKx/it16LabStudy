@@ -1,0 +1,168 @@
+:root {
+  --bg: #f6f8fb;
+  --card: #ffffff;
+  --text: #17212b;
+  --muted: #607385;
+  --primary: #0b7a75;
+  --danger: #be2c2c;
+  --border: #d9e2ec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top right, #e9f6f5, var(--bg) 35%);
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.topbar {
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+
+.topbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand {
+  font-size: 1.25rem;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 8px 20px rgba(11, 122, 117, 0.08);
+}
+
+.auth-card {
+  max-width: 520px;
+  margin: 1.5rem auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.stack-form {
+  display: grid;
+  gap: 0.5rem;
+}
+
+input,
+textarea,
+button,
+a {
+  font: inherit;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 0.55rem 0.85rem;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-light {
+  background: #f1f5f9;
+  color: #22303c;
+  border: 1px solid var(--border);
+}
+
+.btn-danger {
+  background: var(--danger);
+}
+
+.inline-form {
+  display: inline-block;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.flash-list {
+  margin: 1rem 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.flash {
+  padding: 0.65rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid transparent;
+}
+
+.flash-success {
+  background: #e7f9ef;
+  border-color: #b9ecd0;
+}
+
+.flash-error {
+  background: #ffeaea;
+  border-color: #ffbcbc;
+}
+
+.flash-warning {
+  background: #fff8df;
+  border-color: #f1df97;
+}
+
+.detail-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.detail-item {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem;
+  background: #fbfdff;
+}
+
+.actions {
+  margin-top: 0.6rem;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+@media (min-width: 850px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
